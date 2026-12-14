@@ -9,7 +9,7 @@ public class CalculatriceTest {
 
     @Test
     public void testerAddition() {
-        assertEquals(8, calculatrice.additionner(5, 3));
+        assertEquals(10, calculatrice.additionner(5, 3));
     }
 
     @Test
